@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: WTFPL
-FROM opensuse/leap:latest@sha256:2a2850caec07236eccfe98846f5ed18a67739545620bc5364af1999b4b970665
+FROM opensuse/leap:latest@sha256:b4c91e54541a62f5c1dd07aa604170ece3d8536da9072f5124d4fc39c10e7e47
 
 RUN zypper refresh \
 	&& zypper update -y \
